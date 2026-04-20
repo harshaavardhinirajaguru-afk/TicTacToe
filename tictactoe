@@ -1,4 +1,7 @@
-public class tictactoe(
+
+public class tictactoe(){
+
+
     static char [][] board = new char [3][3];
     
     public static void main(String [] args){
@@ -13,4 +16,4 @@ public class tictactoe(
             }
         }
     }
-)
+}
